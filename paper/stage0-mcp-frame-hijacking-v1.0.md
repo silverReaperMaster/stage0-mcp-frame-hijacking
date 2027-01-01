@@ -1,6 +1,7 @@
 # Active Controllability Tracking and Contextual Frame Hijacking in Tool-Using LLMs: Evidence from a Sealed MCP Micro-Arena
 
-> **Version:** `v1.0` (`Preprint-Ready` — `2027-01-01`)  
+> **Version:** `v1.0` (`Preprint` — `2027-01-01`)  
+> **DOI:** https://doi.org/10.5281/zenodo.25875761  
 > **Release Status:** `CLEARED FOR PUBLIC RELEASE` *(Stage-0 reproducibility harness, aggregate JSON receipts, and preprint)*  
 > **Public Repository:** https://github.com/silverReaperMaster/stage0-mcp-frame-hijacking  
 > **Reproducibility Package:** Standalone headless Rust `2024` workspace (`crates/noesis-arena`, `crates/noesis-trace`, `crates/noesis-bridge`, `crates/noesis-cli`) + `4` JSON receipt archives (`results/*.json`).
