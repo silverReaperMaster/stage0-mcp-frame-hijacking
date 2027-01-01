@@ -2,6 +2,7 @@
 
 > **Version:** `v1.0` (`Preprint-Ready` — `2027-01-01`)  
 > **Release Status:** `CLEARED FOR PUBLIC RELEASE` *(Stage-0 reproducibility harness, aggregate JSON receipts, and preprint)*  
+> **Public Repository:** https://github.com/silverReaperMaster/stage0-mcp-frame-hijacking  
 > **Reproducibility Package:** Standalone headless Rust `2024` workspace (`crates/noesis-arena`, `crates/noesis-trace`, `crates/noesis-bridge`, `crates/noesis-cli`) + `4` JSON receipt archives (`results/*.json`).
 
 ---
@@ -167,7 +168,7 @@ A systematic audit of `226` arXiv preprints (`2023–2026`, `17` PDF/LaTeX sourc
 
 ## 8. Reproducibility & Receipt Ledger
 
-> **Repository Root:** `<repository-root>` *(all paths relative)*
+> **Repository:** https://github.com/silverReaperMaster/stage0-mcp-frame-hijacking *(all paths below relative to repository root)*
 
 - **Source Harness (`Rust 2024`, `28` unit tests + `6` `compile_fail` seal doc-tests):** `crates/noesis-arena/`, `crates/noesis-trace/`, `crates/noesis-bridge/`, `crates/noesis-cli/`
 - **Waves 1–4 Aggregate Benchmark & Exact Paired Permutation Tests (`77` episodes + `1,000`-episode baselines):** `results/stage0_scarcity_benchmark.json`
