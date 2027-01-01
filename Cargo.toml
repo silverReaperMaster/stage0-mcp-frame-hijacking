@@ -1,0 +1,55 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/noesis-arena",
+    "crates/noesis-trace",
+    "crates/noesis-bridge",
+    "crates/noesis-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.87"
+authors = ["Noesis"]
+license = "MIT OR Apache-2.0"
+publish = false
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+missing_docs = "deny"
+rust_2018_idioms = { level = "warn", priority = -1 }
+unexpected_cfgs = "warn"
+unfulfilled_lint_expectations = "warn"
+
+[workspace.lints.rustdoc]
+broken_intra_doc_links = "deny"
+private_intra_doc_links = "warn"
+invalid_codeblock_attributes = "deny"
+
+[workspace.lints.clippy]
+all = { level = "deny", priority = -1 }
+undocumented_unsafe_blocks = "deny"
+unnecessary_safety_comment = "deny"
+allow_attributes_without_reason = "deny"
+clone_on_ref_ptr = "warn"
+disallowed_script_idents = "deny"
+assertions_on_result_states = "warn"
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "warn"
+dbg_macro = "deny"
+todo = "warn"
+unimplemented = "warn"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+ureq = { version = "2", default-features = false, features = ["tls", "native-certs", "gzip"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = false

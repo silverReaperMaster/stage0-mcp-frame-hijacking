@@ -1,0 +1,14 @@
+[package]
+name = "noesis-arena"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "Pure deterministic Stage-0 5-robot information-scarcity arena with compile-time oracle_seal."
+
+[dependencies]
+
+[lints]
+workspace = true
